@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/CppGameLearn.dir/Timber.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Timber.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Timber.cpp",
+  "output": "CMakeFiles/CppGameLearn.dir/Timber.cpp.o"
+}
+]
