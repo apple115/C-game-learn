@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/player.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/player.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/player.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/player.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/ZombieArena.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/ZombieArena.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/ZombieArena.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/ZombieArena.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/CreateBackground.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/CreateBackground.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/CreateBackground.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/CreateBackground.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/CreateHorde.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/CreateHorde.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/CreateHorde.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/CreateHorde.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/Zombie.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/Zombie.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/Zombie.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/Zombie.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/TextureHolder.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/TextureHolder.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/TextureHolder.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/TextureHolder.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/Bullet.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/Bullet.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/Bullet.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/Bullet.cpp.o"
+},
+{
+  "directory": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++20 -arch arm64 -o CMakeFiles/Zombie-Arena.dir/Pickup.cpp.o -c /Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/Pickup.cpp",
+  "file": "/Users/apple115/CodeSpace/C++GameLearn/Zombie-Arena/Pickup.cpp",
+  "output": "CMakeFiles/Zombie-Arena.dir/Pickup.cpp.o"
+}
+]
