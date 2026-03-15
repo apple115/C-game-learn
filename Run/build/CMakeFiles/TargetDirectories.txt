@@ -1,0 +1,3 @@
+/Users/apple115/CodeSpace/C++GameLearn/Run/build/CMakeFiles/Run.dir
+/Users/apple115/CodeSpace/C++GameLearn/Run/build/CMakeFiles/edit_cache.dir
+/Users/apple115/CodeSpace/C++GameLearn/Run/build/CMakeFiles/rebuild_cache.dir
